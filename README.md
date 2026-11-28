@@ -12,6 +12,16 @@ Entrega referente à **AV2** da disciplina de **Códigos de Alta Performance - M
 
 Cada registro aceita de 1 a 2.000 ml, e a meta diária pode ser definida de 1 a 10.000 ml. Esses são limites de entrada do aplicativo, não recomendações de consumo. O total registrado no dia pode ultrapassar a meta.
 
+## Telas do Aplicativo
+
+| Início | Histórico | Meta diária |
+| --- | --- | --- |
+| <img src="docs/images/inicio.jpg" alt="Tela inicial com o progresso diário" width="240"> | <img src="docs/images/historico.jpg" alt="Histórico de consumo" width="240"> | <img src="docs/images/meta-diaria.jpg" alt="Diálogo para alterar a meta diária" width="240"> |
+
+| Quantidade personalizada | Edição de consumo | Exclusão de registro |
+| --- | --- | --- |
+| <img src="docs/images/registrar-consumo.jpg" alt="Diálogo para registrar uma quantidade personalizada" width="240"> | <img src="docs/images/editar-consumo.jpg" alt="Diálogo para editar um consumo" width="240"> | <img src="docs/images/excluir-registro.jpg" alt="Confirmação de exclusão de um registro" width="240"> |
+
 ## Tecnologias Utilizadas
 
 - **Linguagem e interface:** Kotlin, Jetpack Compose e Material 3.
